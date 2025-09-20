@@ -2,7 +2,7 @@
 
 This package provides official public holidays and special days in the Netherlands.
 
-Public holidays are defined in the [Algemene termijnenwet (1964)](https://wetten.overheid.nl/BWBR0002448/2010-10-10).
+Public holidays are defined in the [[https://wetten.overheid.nl/BWBR0002448/2010-10-10][Algemene termijnenwet]] (1964):
 
 - Nieuwjaarsdag
 - Goede Vrijdag
