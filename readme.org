@@ -9,7 +9,7 @@ Public holidays are defined in the [[https://wetten.overheid.nl/BWBR0002448/2010
 - Tweede Paasdag
 - Tweede Pinksterdag
 - Hemelvaartsdag
-- Koningsdag
+- Koningsdag (valid from 2014 onwards)
 - Bevrijdingsdag
 
 This package also defines special days that are not public holidays:
