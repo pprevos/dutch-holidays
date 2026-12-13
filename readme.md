@@ -1,10 +1,12 @@
 # dutch-holidays
 
-Dutch holiday definitions for the Emacs calendar. This package provides customizable holiday lists for use with Emacs's calendar holiday support:
+Dutch holiday definitions for the Emacs calendar. This package provides holiday lists for use with Emacs's calendar holiday support:
 
 - `holiday-dutch-holidays`: All Dutch holidays and special days.
 - `holiday-dutch-official-holidays`: Statutory public holidays.
 - `holiday-dutch-special-days`: Cultural and informal observance days.
+
+This package is an improved version of the unmaintained [netherlands-holiday](https://github.com/abo-abo/netherlands-holidays) package.
 
 ## Included Holidays
 
